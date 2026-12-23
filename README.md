@@ -1,63 +1,49 @@
-# 🚀 Awesome Automation Tools & Microservices Suite
+# Svl Tools
 
-[![Python Version](https://img.shields.io/badge/Python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12-blue?logo=python)](https://python.org)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-brightgreen)]()
-[![Live Site](https://img.shields.io/badge/Website-Live%20Showcase-indigo)](https://svl550.github.io/awesome-automation-tools/)
-[![Store](https://img.shields.io/badge/Gumroad-Verified%20Store-ff90e8?logo=gumroad)](https://svl.gumroad.com)
-[![License](https://img.shields.io/badge/License-Commercial%20Ready-orange)]()
+Spreadsheets, company data and Python tools. Pay once and download right away.
 
-A curated collection of production-grade, lightweight Python automation tools, scrapers, APIs, and microservices for developers, digital agencies, and growth engineers.
+**[Open the website](https://svl550.github.io/awesome-automation-tools/)** or go to the [Gumroad store](https://svl.gumroad.com).
 
-👉 **Official Website**: [https://svl550.github.io/awesome-automation-tools/](https://svl550.github.io/awesome-automation-tools/)  
-👉 **Gumroad Store**: [https://svl.gumroad.com](https://svl.gumroad.com)
+This repository holds the website. The products themselves are downloads on Gumroad.
 
----
+## Spreadsheets for Excel and Google Sheets
 
-## ⚡ Direct Download Directory
+[![Budget Planner 2027](covers/budget-planner-2027.png)](https://svl.gumroad.com/l/budget-2027)
 
-| Tool | Category | Price | Direct Link |
-| :--- | :--- | :---: | :---: |
-| 🛡️ **SpamShield API** | Security / Anti-Fraud | €14 / $14 | [Download Tool](https://svl.gumroad.com/l/tjqmo) |
-| 📍 **Local Lead Scraper Pro** | B2B Growth / Maps | €9 / $9 | [Download Tool](https://svl.gumroad.com/l/ibirjh) |
-| 🧾 **Invoice Generator Pro** | Finance / Freelance | €9 / $9 | [Download Tool](https://svl.gumroad.com/l/blkgcg) |
-| 🔍 **SEO Health Checker Pro** | Marketing / SEO | $9 | [Download Tool](https://svl.gumroad.com/l/pgqgn) |
-| 🎬 **YouTube Transcript Extractor** | Media / AI | $9 | [Download Tool](https://svl.gumroad.com/l/hsjtr) |
-| 🖼️ **Bulk Image WebP Optimizer** | Web Performance | $9 | [Download Tool](https://svl.gumroad.com/l/kwgly) |
-| 📱 **Social Media Post Formatter** | Social Media | $9 | [Download Tool](https://svl.gumroad.com/l/lltnax) |
-| 📈 **Crypto Price Tracker Bot** | Web3 / Trading | $9 | [Download Tool](https://svl.gumroad.com/l/kiyujf) |
-| 📲 **QR Code Vector Generator** | Design / Utility | **$0+ (FREE)** | [**Free Download**](https://svl.gumroad.com/l/jkpvt) |
-| 🌟 **Ultimate Master Bundle** | **All 9 Tools in 1** | **$39** | [**Get Master Suite**](https://svl.gumroad.com/l/qzpfma) |
+| Product | What it does | Price |
+|---|---|---:|
+| [Budget Planner 2027](https://svl.gumroad.com/l/budget-2027) | Set a budget, log what you spend and see what is left each month. | $9 |
+| [Freelance Business Tracker](https://svl.gumroad.com/l/freelance-tracker) | Invoices, late payments, expenses and the amount to set aside for tax. | $9 |
+| [Shop Inventory and Profit Tracker](https://svl.gumroad.com/l/shop-tracker) | Stock levels, channel fees and the real profit on every sale. | $9 |
+| [Study Planner](https://svl.gumroad.com/l/study-planner) | Exam dates, grades and what to review today. | $9 |
+| [Spreadsheet Bundle](https://svl.gumroad.com/l/spreadsheet-bundle) | All four spreadsheets | $19 |
 
----
+## Company data in CSV, JSON and SQLite
 
-## 🛠️ Highlights & Quick Previews
+| Product | What it contains | Price |
+|---|---|---:|
+| [Software Companies Database 2026](https://svl.gumroad.com/l/gnmoo) | 4,530 companies in 119 countries. The AI list is already included. | $19+ |
+| [AI Companies 2026](https://svl.gumroad.com/l/ai-companies-2026) | 817 AI companies in 77 countries. A smaller file if AI is all you need. | $9 |
 
-### 1. SpamShield API (Disposable Email & Fraud Prevention)
-Detect temporary burner emails (Yopmail, 10minutemail, etc.) and check DNS MX mail servers in real-time.
-```python
-# Sample API Output
-{
-  "email": "spammer@yopmail.com",
-  "status": "disposable",
-  "is_disposable": true,
-  "risk_score": 99,
-  "recommendation": "reject"
-}
-```
+Free samples on Kaggle: [500 software companies](https://www.kaggle.com/datasets/hesfjsq/global-saas-and-tech-startups-directory-2026) and [200 AI companies](https://www.kaggle.com/datasets/hesfjsq/ai-companies-by-country-and-year-2026).
 
-### 2. Local Lead Scraper Pro (Google Maps Extractor)
-Extract business name, address, phone number, category, and GPS coordinates without expensive Google Cloud API keys.
-```bash
-python cli.py -q "Plumber" -l "Miami" -n 50 -o "leads.csv"
-```
+## Python tools
 
-### 3. Master Bundle Unified Launcher
-The Master Bundle comes with a single centralized runner (`master_launcher.py`) allowing you to launch any of the 9 utilities directly from your terminal:
-```bash
-python master_launcher.py
-```
+| Product | What it does | Price |
+|---|---|---:|
+| [SpamShield source code](https://svl.gumroad.com/l/tjqmo) | Checks emails against 400+ disposable domains, with mail server lookup. | €14 |
+| [Local Lead Scraper](https://svl.gumroad.com/l/ibirjh) | Exports local business listings to CSV or Excel. | €9 |
+| [Invoice Generator](https://svl.gumroad.com/l/blkgcg) | Creates print-ready HTML and PDF invoices. | €9 |
+| [SEO Health Checker](https://svl.gumroad.com/l/pgqgn) | Audits a page and writes an HTML report. | $9 |
+| [YouTube Transcript Extractor](https://svl.gumroad.com/l/hsjtr) | Saves transcripts as text or subtitles. | $9 |
+| [Bulk Image WebP Optimizer](https://svl.gumroad.com/l/kwgly) | Converts whole folders of images to WebP. | $9 |
+| [Social Media Post Formatter](https://svl.gumroad.com/l/lltnax) | Turns notes into LinkedIn posts and threads. | $9 |
+| [Crypto Price Tracker](https://svl.gumroad.com/l/kiyujf) | Sends price alerts to Discord. | $9 |
+| [QR Code Generator](https://svl.gumroad.com/l/jkpvt) | SVG codes for links, Wi-Fi and contact cards. | Free |
+| [Python Bundle](https://svl.gumroad.com/l/qzpfma) | All nine tools and a launcher | $24 |
 
----
+You need Python installed and basic command line knowledge.
 
-## 🔒 Commercial License
-All purchases on our store grant you permanent, royalty-free commercial rights to use, modify, and integrate these scripts into unlimited personal and commercial client projects.
+## Free tools in your browser
+
+[DevToolkit Pro](https://svl550.github.io/dev-tools-hub/) needs no installation.

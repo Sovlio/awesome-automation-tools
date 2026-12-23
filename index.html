@@ -1,212 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Awesome Automation Suite - Python Tools, Scrapers & Microservices</title>
-    <meta name="description" content="Production-ready Python automation tools, Google Maps scrapers, APIs, and microservices for developers and agencies.">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Inter', sans-serif; }
-        .gradient-text {
-            background: linear-gradient(135deg, #60a5fa 0%, #a855f7 50%, #ec4899 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Svl Tools: spreadsheets, company data and Python tools</title>
+<meta name="description" content="Budget, freelance, shop and study spreadsheets, sourced company data and Python tools. One-time payment, instant download.">
+<link rel="canonical" href="https://svl550.github.io/awesome-automation-tools/">
+<meta property="og:title" content="Svl Tools: spreadsheets, company data and Python tools">
+<meta property="og:description" content="Pay once, download right away.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://svl550.github.io/awesome-automation-tools/">
+<meta property="og:image" content="https://svl550.github.io/awesome-automation-tools/covers/template-bundle.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230f766e'/><path d='M9 10h14M9 16h14M9 22h8' stroke='white' stroke-width='3' stroke-linecap='round'/></svg>">
+<style>
+:root{--ink:#0b131f;--soft:#4b5a6b;--line:#d9e1e6;--bg:#f6f8f8;--card:#fff;--acc:#0f766e;--acc-d:#0b5c56}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--acc)}
+a:focus-visible{outline:3px solid #f59e0b;outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+header{background:var(--ink);color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:18px 0}
+nav strong{font-size:19px;margin-right:auto}
+nav a{color:#d5dee6;text-decoration:none;font-size:16px;padding:6px 0}
+nav a:hover{color:#fff;text-decoration:underline}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:44px;align-items:center;padding:48px 0 64px}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.08;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
+.hero p{color:#c4d0da;font-size:19px;margin:0 0 26px;max-width:46ch}
+.hero img{width:100%;height:auto;border-radius:14px;border:1px solid #223144;display:block}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;padding:9px 18px;border-radius:9px}
+.btn:hover{background:var(--acc-d)}
+.hero .btn{background:#34d399;color:#06251d;padding:13px 22px;font-size:18px}
+.hero .btn:hover{background:#6ee7b7}
+section{padding:56px 0 8px}
+h2{font-size:30px;letter-spacing:-.01em;margin:0 0 6px}
+.lead{color:var(--soft);margin:0 0 24px;max-width:64ch}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.shot img{display:block;width:100%;height:auto}
+.body{padding:20px;display:flex;flex-direction:column;flex:1}
+h3{font-size:20px;margin:0 0 4px;line-height:1.3}
+.body p,li p{color:var(--soft);margin:0}
+.buy{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:18px}
+.buy b{font-size:22px}
+.pack{margin-top:22px;background:#e3f2ef;border:1px solid #b5dad3;border-radius:14px;padding:22px 24px;display:flex;gap:18px 28px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.pack p{margin:0;color:#2c4a48}
+.pack>div{flex:1 1 380px}
+ul.tools{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.tools li{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:15px 22px;border-top:1px solid var(--line)}
+.tools li:first-child{border-top:0}
+.tools h3{font-size:18px}
+.tools b{white-space:nowrap}
+.note{color:var(--soft);margin:18px 0 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 20px;margin-bottom:10px}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 2px;color:var(--soft);max-width:70ch}
+footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 0 40px;color:var(--soft)}
+footer .wrap{display:flex;gap:8px 24px;flex-wrap:wrap}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:30px;padding:26px 0 44px}.grid{grid-template-columns:1fr}nav strong{flex-basis:100%}section{padding-top:44px}}
+</style>
 </head>
-<body class="bg-slate-950 text-slate-100 min-h-screen antialiased selection:bg-pink-500 selection:text-white">
-
-    <!-- Navbar -->
-    <nav class="border-b border-slate-800/80 bg-slate-950/70 backdrop-blur-md sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-3">
-                <span class="text-2xl">⚡</span>
-                <span class="font-extrabold text-lg tracking-tight">Automation<span class="text-indigo-400">Suite</span></span>
-            </div>
-            <div class="flex items-center space-x-4">
-                <a href="https://github.com/Svl550/awesome-automation-tools" target="_blank" rel="noopener" class="text-sm text-slate-400 hover:text-white transition flex items-center gap-1">
-                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                    GitHub
-                </a>
-                <a href="https://svl.gumroad.com" target="_blank" rel="noopener" class="bg-indigo-600 hover:bg-indigo-500 text-white font-medium text-sm px-4 py-2 rounded-lg transition shadow-lg shadow-indigo-500/20">
-                    Visit Store →
-                </a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <header class="py-20 px-6 text-center max-w-4xl mx-auto">
-        <div class="inline-flex items-center gap-2 bg-indigo-950/60 border border-indigo-700/40 px-3 py-1.5 rounded-full text-indigo-300 text-xs font-semibold uppercase tracking-wider mb-8">
-            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-            Production-Ready Python Tools
-        </div>
-        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-6">
-            Automate Your Work with <br><span class="gradient-text">Battle-Tested Python Scripts</span>
-        </h1>
-        <p class="text-slate-400 text-lg md:text-xl leading-relaxed mb-10 max-w-2xl mx-auto">
-            Lightweight, standalone tools designed for developers, growth hackers, and agencies. No subscriptions, permanent commercial license.
-        </p>
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="https://svl.gumroad.com/l/qzpfma" target="_blank" rel="noopener" class="w-full sm:w-auto bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 hover:opacity-90 text-white font-bold px-8 py-4 rounded-xl shadow-xl shadow-indigo-500/25 transition">
-                🚀 Get The Master Bundle ($24)
-            </a>
-            <a href="https://svl.gumroad.com/l/jkpvt" target="_blank" rel="noopener" class="w-full sm:w-auto bg-slate-900 border border-emerald-500/40 hover:border-emerald-500 text-emerald-300 font-semibold px-8 py-4 rounded-xl transition">
-                🎁 Try Free Tool ($0+)
-            </a>
-        </div>
-    </header>
-
-    <!-- Grid of Products -->
-    <section class="max-w-7xl mx-auto px-6 py-12">
-        <div class="text-center mb-16">
-            <h2 class="text-3xl font-bold text-white mb-3">Individual Automation Tools</h2>
-            <p class="text-slate-400 text-sm">Download the exact source code you need with zero recurring fees.</p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-
-            <!-- Tool 1 -->
-            <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition">
-                <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="text-3xl">🛡️</span>
-                        <span class="bg-emerald-950/80 border border-emerald-700/50 text-emerald-400 text-xs font-semibold px-2.5 py-1 rounded-md">€14 / $14</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">SpamShield API</h3>
-                    <p class="text-slate-400 text-sm mb-4">Real-time disposable burner email & fraud detection API. Checks 400+ known temporary domains and DNS MX records.</p>
-                </div>
-                <a href="https://svl.gumroad.com/l/tjqmo" target="_blank" rel="noopener" class="mt-4 block text-center bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-semibold py-2.5 rounded-lg transition">Get Tool ($14) →</a>
-            </div>
-
-            <!-- Tool 2 -->
-            <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition">
-                <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="text-3xl">📍</span>
-                        <span class="bg-emerald-950/80 border border-emerald-700/50 text-emerald-400 text-xs font-semibold px-2.5 py-1 rounded-md">€9 / $9</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Local Lead Scraper Pro</h3>
-                    <p class="text-slate-400 text-sm mb-4">Extract local businesses, shops, phone numbers, and addresses directly into CSV & Excel without expensive Google Maps API keys.</p>
-                </div>
-                <a href="https://svl.gumroad.com/l/ibirjh" target="_blank" rel="noopener" class="mt-4 block text-center bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-semibold py-2.5 rounded-lg transition">Get Tool ($9) →</a>
-            </div>
-
-            <!-- Tool 3 -->
-            <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition">
-                <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="text-3xl">🧾</span>
-                        <span class="bg-emerald-950/80 border border-emerald-700/50 text-emerald-400 text-xs font-semibold px-2.5 py-1 rounded-md">€9 / $9</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Invoice Generator Pro</h3>
-                    <p class="text-slate-400 text-sm mb-4">Modern HTML5 & print-ready PDF invoice engine with automated subtotal, taxes, discounts, and custom branding.</p>
-                </div>
-                <a href="https://svl.gumroad.com/l/blkgcg" target="_blank" rel="noopener" class="mt-4 block text-center bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-semibold py-2.5 rounded-lg transition">Get Tool ($9) →</a>
-            </div>
-
-            <!-- Tool 4 -->
-            <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition">
-                <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="text-3xl">🔍</span>
-                        <span class="bg-emerald-950/80 border border-emerald-700/50 text-emerald-400 text-xs font-semibold px-2.5 py-1 rounded-md">$9</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">SEO Health Checker Pro</h3>
-                    <p class="text-slate-400 text-sm mb-4">Audit any website in seconds for meta tags, missing image alt attributes, response latency, and produce branded client HTML reports.</p>
-                </div>
-                <a href="https://svl.gumroad.com/l/pgqgn" target="_blank" rel="noopener" class="mt-4 block text-center bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-semibold py-2.5 rounded-lg transition">Get Tool ($9) →</a>
-            </div>
-
-            <!-- Tool 5 -->
-            <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition">
-                <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="text-3xl">🎬</span>
-                        <span class="bg-emerald-950/80 border border-emerald-700/50 text-emerald-400 text-xs font-semibold px-2.5 py-1 rounded-md">$9</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">YouTube Transcript Extractor</h3>
-                    <p class="text-slate-400 text-sm mb-4">Extract continuous transcripts and timestamped .srt subtitles from any YouTube video in seconds for AI summaries and newsletters.</p>
-                </div>
-                <a href="https://svl.gumroad.com/l/hsjtr" target="_blank" rel="noopener" class="mt-4 block text-center bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-semibold py-2.5 rounded-lg transition">Get Tool ($9) →</a>
-            </div>
-
-            <!-- Tool 6 -->
-            <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition">
-                <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="text-3xl">🖼️</span>
-                        <span class="bg-emerald-950/80 border border-emerald-700/50 text-emerald-400 text-xs font-semibold px-2.5 py-1 rounded-md">$9</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Bulk Image WebP Optimizer</h3>
-                    <p class="text-slate-400 text-sm mb-4">Batch compress entire directories of PNG and JPG images into lightweight WebP format to accelerate page loading.</p>
-                </div>
-                <a href="https://svl.gumroad.com/l/kwgly" target="_blank" rel="noopener" class="mt-4 block text-center bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-semibold py-2.5 rounded-lg transition">Get Tool ($9) →</a>
-            </div>
-
-            <!-- Tool 7 -->
-            <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition">
-                <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="text-3xl">📱</span>
-                        <span class="bg-emerald-950/80 border border-emerald-700/50 text-emerald-400 text-xs font-semibold px-2.5 py-1 rounded-md">$9</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Social Media Post Formatter</h3>
-                    <p class="text-slate-400 text-sm mb-4">Turn markdown notes into LinkedIn posts (Unicode bold, spacing) and numbered Twitter/X threads in 1 click.</p>
-                </div>
-                <a href="https://svl.gumroad.com/l/lltnax" target="_blank" rel="noopener" class="mt-4 block text-center bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-semibold py-2.5 rounded-lg transition">Get Tool ($9) →</a>
-            </div>
-
-            <!-- Tool 8 -->
-            <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition">
-                <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="text-3xl">📈</span>
-                        <span class="bg-emerald-950/80 border border-emerald-700/50 text-emerald-400 text-xs font-semibold px-2.5 py-1 rounded-md">$9</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Crypto Price Tracker Bot</h3>
-                    <p class="text-slate-400 text-sm mb-4">Real-time Bitcoin, Ethereum, and asset tracker with automated push notifications sent to your Discord channel via Webhook.</p>
-                </div>
-                <a href="https://svl.gumroad.com/l/kiyujf" target="_blank" rel="noopener" class="mt-4 block text-center bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-semibold py-2.5 rounded-lg transition">Get Tool ($9) →</a>
-            </div>
-
-            <!-- Tool 9 -->
-            <div class="bg-slate-900/60 border border-emerald-500/50 rounded-2xl p-6 flex flex-col justify-between relative overflow-hidden">
-                <div class="absolute top-0 right-0 bg-emerald-500 text-slate-950 text-[10px] font-black uppercase px-3 py-0.5 rounded-bl-lg">FREE</div>
-                <div>
-                    <div class="flex items-center justify-between mb-4">
-                        <span class="text-3xl">📲</span>
-                        <span class="bg-emerald-500/20 text-emerald-400 text-xs font-bold px-2.5 py-1 rounded-md">$0+ (Free)</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">QR Code Vector Generator</h3>
-                    <p class="text-slate-400 text-sm mb-4">Generate infinite-resolution SVG vector QR codes for URLs, one-scan Wi-Fi connections, and vCard digital business cards.</p>
-                </div>
-                <a href="https://svl.gumroad.com/l/jkpvt" target="_blank" rel="noopener" class="mt-4 block text-center bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-bold py-2.5 rounded-lg shadow-lg shadow-emerald-500/20 transition">Download Free ($0+) →</a>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Master Banner Call To Action -->
-    <section class="max-w-5xl mx-auto px-6 py-16">
-        <div class="bg-gradient-to-r from-indigo-900/40 via-purple-900/40 to-pink-900/40 border border-indigo-500/30 rounded-3xl p-8 md:p-12 text-center relative overflow-hidden">
-            <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4">Want All 9 Tools in One Package?</h2>
-            <p class="text-slate-300 max-w-xl mx-auto mb-8 text-sm md:text-base">
-                Get the Master Suite including all 9 tools, lifetime commercial rights, and the centralized CLI master launcher for $24 instead of $77 separately.
-            </p>
-            <a href="https://svl.gumroad.com/l/qzpfma" target="_blank" rel="noopener" class="inline-block bg-white text-slate-950 hover:bg-slate-100 font-bold px-8 py-3.5 rounded-xl shadow-lg transition">
-                Get The Master Bundle ($24) →
-            </a>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="border-t border-slate-900 py-10 text-center text-xs text-slate-500">
-        <p>© 2026 AutomationSuite. Released under Commercial Royalty-Free License.</p>
-        <p class="mt-2">Official Store: <a href="https://svl.gumroad.com" class="text-indigo-400 hover:underline">svl.gumroad.com</a></p>
-    </footer>
-
+<body>
+<header><div class="wrap">
+<nav aria-label="Main"><strong>Svl Tools</strong><a href="#spreadsheets">Spreadsheets</a><a href="#data">Company data</a><a href="#python">Python tools</a><a href="https://svl.gumroad.com">Store</a></nav>
+<div class="hero"><div><h1>Spreadsheets, company data and Python tools</h1><p>Pay once and download right away. No subscription and no account to manage.</p><a class="btn" href="#spreadsheets">See the spreadsheets</a></div><img src="covers/budget-planner-2027.png" alt="Budget Planner 2027 dashboard with income, expenses, savings and a monthly chart" width="1280" height="720"></div>
+</div></header>
+<main class="wrap">
+<section id="spreadsheets"><h2>Spreadsheets</h2><p class="lead">For Excel and Google Sheets. Each one comes blank, plus an example file with invented data so you can see how it works.</p>
+<div class="grid"><article class="card"><a class="shot" href="https://svl.gumroad.com/l/budget-2027" tabindex="-1" aria-hidden="true"><img src="covers/budget-planner-2027.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Budget Planner 2027</h3><p>Set a budget, log what you spend and see what is left each month.</p><div class="buy"><b>$9</b><a class="btn" href="https://svl.gumroad.com/l/budget-2027">View<span class="sr"> Budget Planner 2027</span></a></div></div></article>
+<article class="card"><a class="shot" href="https://svl.gumroad.com/l/freelance-tracker" tabindex="-1" aria-hidden="true"><img src="covers/freelance-tracker.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Freelance Business Tracker</h3><p>Invoices, late payments, expenses and the amount to set aside for tax.</p><div class="buy"><b>$9</b><a class="btn" href="https://svl.gumroad.com/l/freelance-tracker">View<span class="sr"> Freelance Business Tracker</span></a></div></div></article>
+<article class="card"><a class="shot" href="https://svl.gumroad.com/l/shop-tracker" tabindex="-1" aria-hidden="true"><img src="covers/shop-inventory-profit.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Shop Inventory and Profit Tracker</h3><p>Stock levels, channel fees and the real profit on every sale.</p><div class="buy"><b>$9</b><a class="btn" href="https://svl.gumroad.com/l/shop-tracker">View<span class="sr"> Shop Inventory and Profit Tracker</span></a></div></div></article>
+<article class="card"><a class="shot" href="https://svl.gumroad.com/l/study-planner" tabindex="-1" aria-hidden="true"><img src="covers/study-planner.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Study Planner</h3><p>Exam dates, grades and what to review today.</p><div class="buy"><b>$9</b><a class="btn" href="https://svl.gumroad.com/l/study-planner">View<span class="sr"> Study Planner</span></a></div></div></article></div>
+<div class="pack"><div><h3>All four spreadsheets for $19</h3><p>They cost $36 bought one by one.</p></div><a class="btn" href="https://svl.gumroad.com/l/spreadsheet-bundle">View the bundle</a></div></section>
+<section id="data"><h2>Company data</h2><p class="lead">Real companies in CSV, JSON and SQLite, each with a link to its source on Wikidata. No email addresses or personal contacts.</p>
+<div class="grid"><article class="card"><a class="shot" href="https://svl.gumroad.com/l/gnmoo" tabindex="-1" aria-hidden="true"><img src="covers/software-companies-2026.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Software Companies Database 2026</h3><p>4,530 companies in 119 countries. The AI list is already included.</p><div class="buy"><b>$19+</b><a class="btn" href="https://svl.gumroad.com/l/gnmoo">View<span class="sr"> Software Companies Database 2026</span></a></div></div></article>
+<article class="card"><a class="shot" href="https://svl.gumroad.com/l/ai-companies-2026" tabindex="-1" aria-hidden="true"><img src="covers/ai-companies-2026.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>AI Companies 2026</h3><p>817 AI companies in 77 countries. A smaller file if AI is all you need.</p><div class="buy"><b>$9</b><a class="btn" href="https://svl.gumroad.com/l/ai-companies-2026">View<span class="sr"> AI Companies 2026</span></a></div></div></article></div>
+<p class="note">Try it first: free samples of <a href="https://www.kaggle.com/datasets/hesfjsq/global-saas-and-tech-startups-directory-2026">500 software companies</a> and <a href="https://www.kaggle.com/datasets/hesfjsq/ai-companies-by-country-and-year-2026">200 AI companies</a> on Kaggle.</p></section>
+<section id="python"><h2>Python tools</h2><p class="lead">Source code you run on your own computer. You need Python installed and basic command line knowledge.</p>
+<ul class="tools"><li><div><h3><a href="https://svl.gumroad.com/l/tjqmo">SpamShield source code</a></h3><p>Checks emails against 400+ disposable domains, with mail server lookup.</p></div><b>€14</b></li>
+<li><div><h3><a href="https://svl.gumroad.com/l/ibirjh">Local Lead Scraper</a></h3><p>Exports local business listings to CSV or Excel.</p></div><b>€9</b></li>
+<li><div><h3><a href="https://svl.gumroad.com/l/blkgcg">Invoice Generator</a></h3><p>Creates print-ready HTML and PDF invoices.</p></div><b>€9</b></li>
+<li><div><h3><a href="https://svl.gumroad.com/l/pgqgn">SEO Health Checker</a></h3><p>Audits a page and writes an HTML report.</p></div><b>$9</b></li>
+<li><div><h3><a href="https://svl.gumroad.com/l/hsjtr">YouTube Transcript Extractor</a></h3><p>Saves transcripts as text or subtitles.</p></div><b>$9</b></li>
+<li><div><h3><a href="https://svl.gumroad.com/l/kwgly">Bulk Image WebP Optimizer</a></h3><p>Converts whole folders of images to WebP.</p></div><b>$9</b></li>
+<li><div><h3><a href="https://svl.gumroad.com/l/lltnax">Social Media Post Formatter</a></h3><p>Turns notes into LinkedIn posts and threads.</p></div><b>$9</b></li>
+<li><div><h3><a href="https://svl.gumroad.com/l/kiyujf">Crypto Price Tracker</a></h3><p>Sends price alerts to Discord.</p></div><b>$9</b></li>
+<li><div><h3><a href="https://svl.gumroad.com/l/jkpvt">QR Code Generator</a></h3><p>SVG codes for links, Wi-Fi and contact cards.</p></div><b>Free</b></li></ul>
+<div class="pack"><div><h3>All nine tools for $24</h3><p>Includes a launcher to start any tool from one menu.</p></div><a class="btn" href="https://svl.gumroad.com/l/qzpfma">View the bundle</a></div>
+<p class="note">Prefer not to install anything? <a href="https://svl550.github.io/dev-tools-hub/">DevToolkit Pro</a> has free tools that run in your browser.</p></section>
+<section id="questions"><h2>Questions</h2>
+<details><summary>How do I get my files?</summary><p>Gumroad handles the payment and gives you a download link right after it.</p></details>
+<details><summary>Can I use them for client work?</summary><p>Yes. You can use everything here for your own business and for clients. You cannot resell or share the spreadsheet files themselves.</p></details>
+<details><summary>Will the spreadsheets work in my version of Excel?</summary><p>They are made for Excel 2010 or later and Google Sheets. They contain no macros.</p></details>
+<details><summary>How accurate is the company data?</summary><p>Facts come from Wikidata, which volunteers edit, so some can be wrong or out of date. Every website answered when checked in December 2026.</p></details>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Svl</span><a href="https://svl.gumroad.com">Gumroad</a><a href="https://ko-fi.com/svltools">Ko-fi</a><a href="https://github.com/Svl550">GitHub</a><a href="https://www.kaggle.com/hesfjsq">Kaggle</a></div></footer>
 </body>
 </html>
