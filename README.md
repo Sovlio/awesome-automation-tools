@@ -18,6 +18,15 @@ This repository holds the website. The products themselves are downloads on Gumr
 | [Study Planner](https://svl.gumroad.com/l/study-planner) | Exam dates, grades and what to review today. | $9 |
 | [Spreadsheet Bundle](https://svl.gumroad.com/l/spreadsheet-bundle) | All four spreadsheets | $19 |
 
+## Study app for Windows
+
+| Product | What it does | Price |
+|---|---|---:|
+| [Mnémo Study](https://svl550.github.io/mnemo-study/) | Turns your courses into flashcards, quizzes and a study plan. In English, any subject. 14-day free trial. | $19 |
+| [Mnémo Révisions](https://svl550.github.io/mnemo/) | The French version, for medical studies and the EDN exam. 14-day free trial. | €19 |
+
+Free in your browser: [spaced repetition schedule maker](https://svl550.github.io/mnemo-study/spaced-repetition-planner/).
+
 ## Company data in CSV, JSON and SQLite
 
 | Product | What it contains | Price |
