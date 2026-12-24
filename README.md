@@ -1,6 +1,8 @@
-# Svl Tools
+# Sovlio
 
-Spreadsheets, company data and Python tools. Pay once and download right away.
+[![Sovlio](covers/sovlio.png)](https://svl550.github.io/awesome-automation-tools/)
+
+Apps and spreadsheets that do the boring part, plus company data and Python tools.
 
 **[Open the website](https://svl550.github.io/awesome-automation-tools/)** or go to the [Gumroad store](https://svl.gumroad.com).
 
@@ -19,12 +21,15 @@ This repository holds the website. The products themselves are downloads on Gumr
 | [Job Search Tracker](https://svl.gumroad.com/l/job-search-tracker) | Every application in one place, and who to follow up with today. | $5 |
 | [Wedding Planner](https://svl.gumroad.com/l/wedding-planner) | Budget, guests, tables and tasks in one file. | $12 |
 | [Content Calendar 2027](https://payhip.com/b/UT4BC) | Plan your posts for the year and see which channels work. | $7 |
+| [Suivi achat-revente](https://svl.gumroad.com/l/suivi-achat-revente) | In French. Real profit on Vinted, Leboncoin and eBay sales. | €9 |
+| [Suivi micro-entreprise 2027](https://svl.gumroad.com/l/suivi-micro-entreprise) | In French. Income, contributions, limits and VAT for a micro-entreprise. | €12 |
 | [Spreadsheet Bundle](https://svl.gumroad.com/l/spreadsheet-bundle) | Budget, Freelance, Shop and Study together | $19 |
 
-## Study app for Windows
+## Windows apps
 
 | Product | What it does | Price |
 |---|---|---:|
+| [Motamo](https://svl550.github.io/motamo/) | Turns audio and video into text on your own PC, offline. Free to try. | $19 |
 | [Mnémo Study](https://svl550.github.io/mnemo-study/) | Turns your courses into flashcards, quizzes and a study plan. In English, any subject. 7-day free trial. | $29 |
 | [Mnémo Révisions](https://svl550.github.io/mnemo/) | The French version, for medical studies and the EDN exam. 7-day free trial. | €29 |
 

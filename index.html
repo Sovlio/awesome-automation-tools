@@ -3,43 +3,44 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Svl Tools: spreadsheets, company data and Python tools</title>
-<meta name="description" content="Budget, freelance, shop and study spreadsheets, a study app for Windows, sourced company data and Python tools. One-time payment, instant download.">
+<title>Sovlio: apps and spreadsheets that do the boring part</title>
+<meta name="description" content="Windows apps for transcription and revision, spreadsheets for your budget and business, sourced company data and Python tools.">
 <link rel="canonical" href="https://svl550.github.io/awesome-automation-tools/">
-<meta property="og:title" content="Svl Tools: spreadsheets, company data and Python tools">
+<meta property="og:title" content="Sovlio: apps and spreadsheets that do the boring part">
 <meta property="og:description" content="Pay once, download right away.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://svl550.github.io/awesome-automation-tools/">
-<meta property="og:image" content="https://svl550.github.io/awesome-automation-tools/covers/template-bundle.png">
+<meta property="og:image" content="https://svl550.github.io/awesome-automation-tools/covers/sovlio.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230f766e'/><path d='M9 10h14M9 16h14M9 22h8' stroke='white' stroke-width='3' stroke-linecap='round'/></svg>">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
 <style>
-:root{--ink:#0b131f;--soft:#4b5a6b;--line:#d9e1e6;--bg:#f6f8f8;--card:#fff;--acc:#0f766e;--acc-d:#0b5c56}
+:root{--ink:#17182b;--soft:#54566a;--line:#e0e0e8;--bg:#fafafc;--card:#fff;--acc:#17182b;--acc-d:#34365c;--sun:#ffc83d;--link:#3b3fa8}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,"Segoe UI",Roboto,Arial,sans-serif}
-a{color:var(--acc)}
-a:focus-visible{outline:3px solid #f59e0b;outline-offset:3px;border-radius:6px}
+a{color:var(--link)}
+a:focus-visible{outline:3px solid #3b3fa8;outline-offset:3px;border-radius:6px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-header{background:var(--ink);color:#fff}
+header{background:var(--sun);color:var(--ink)}
 nav{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:18px 0}
-nav strong{font-size:19px;margin-right:auto}
-nav a{color:#d5dee6;text-decoration:none;font-size:16px;padding:6px 0}
-nav a:hover{color:#fff;text-decoration:underline}
+nav strong{font-size:23px;margin-right:auto;display:flex;align-items:center;gap:10px;letter-spacing:-.02em}
+nav strong img{border-radius:8px;display:block}
+nav a{color:var(--ink);text-decoration:none;font-size:16px;padding:6px 0}
+nav a:hover{text-decoration:underline}
 .hero{display:grid;grid-template-columns:1fr 1.05fr;gap:44px;align-items:center;padding:48px 0 64px}
 h1{font-size:clamp(34px,5vw,54px);line-height:1.08;letter-spacing:-.02em;margin:0 0 18px;text-wrap:balance}
-.hero p{color:#c4d0da;font-size:19px;margin:0 0 26px;max-width:46ch}
-.hero img{width:100%;height:auto;border-radius:14px;border:1px solid #223144;display:block}
+.hero p{color:#33344d;font-size:19px;margin:0 0 26px;max-width:46ch}
+.hero img{width:100%;height:auto;border-radius:14px;display:block}
 .btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;padding:9px 18px;border-radius:9px}
 .btn:hover{background:var(--acc-d)}
-.hero .btn{background:#34d399;color:#06251d;padding:13px 22px;font-size:18px}
-.hero .btn:hover{background:#6ee7b7}
+.hero .btn{padding:13px 22px;font-size:18px}
 section{padding:56px 0 8px}
 h2{font-size:30px;letter-spacing:-.01em;margin:0 0 6px}
 .lead{color:var(--soft);margin:0 0 24px;max-width:64ch}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.three{grid-template-columns:repeat(3,1fr)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
 .shot img{display:block;width:100%;height:auto}
 .body{padding:20px;display:flex;flex-direction:column;flex:1}
@@ -47,8 +48,8 @@ h3{font-size:20px;margin:0 0 4px;line-height:1.3}
 .body p,li p{color:var(--soft);margin:0}
 .buy{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:18px}
 .buy b{font-size:22px}
-.pack{margin-top:22px;background:#e3f2ef;border:1px solid #b5dad3;border-radius:14px;padding:22px 24px;display:flex;gap:18px 28px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.pack p{margin:0;color:#2c4a48}
+.pack{margin-top:22px;background:#fff3cf;border:1px solid #f0d78e;border-radius:14px;padding:22px 24px;display:flex;gap:18px 28px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.pack p{margin:0;color:#4a4530}
 .pack>div{flex:1 1 380px}
 ul.tools{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px}
 .tools li{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:15px 22px;border-top:1px solid var(--line)}
@@ -61,15 +62,20 @@ summary{font-weight:600;cursor:pointer}
 details p{margin:10px 0 2px;color:var(--soft);max-width:70ch}
 footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 0 40px;color:var(--soft)}
 footer .wrap{display:flex;gap:8px 24px;flex-wrap:wrap}
-@media(max-width:760px){.hero{grid-template-columns:1fr;gap:30px;padding:26px 0 44px}.grid{grid-template-columns:1fr}nav strong{flex-basis:100%}section{padding-top:44px}}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:30px;padding:26px 0 44px}.grid,.three{grid-template-columns:1fr}nav strong{flex-basis:100%}section{padding-top:44px}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-<nav aria-label="Main"><strong>Svl Tools</strong><a href="#spreadsheets">Spreadsheets</a><a href="#study">Study app</a><a href="#data">Company data</a><a href="#python">Python tools</a><a href="https://svl.gumroad.com">Store</a></nav>
-<div class="hero"><div><h1>Spreadsheets, company data and Python tools</h1><p>Pay once and download right away. No subscription and no account to manage.</p><a class="btn" href="#spreadsheets">See the spreadsheets</a></div><img src="covers/budget-planner-2027.png" alt="Budget Planner 2027 dashboard with income, expenses, savings and a monthly chart" width="1280" height="720"></div>
+<nav aria-label="Main"><strong><img src="logo-dark.svg" alt="" width="34" height="34">Sovlio</strong><a href="#apps">Windows apps</a><a href="#spreadsheets">Spreadsheets</a><a href="#data">Company data</a><a href="#python">Python tools</a><a href="https://svl.gumroad.com">Store</a></nav>
+<div class="hero"><div><h1>Apps and spreadsheets that do the boring part</h1><p>Turn recordings into text, revise a course, plan a budget or track your sales. In English or French.</p><a class="btn" href="#apps">See the apps</a></div><img src="covers/hero.png" alt="Motamo, a resale tracker and a budget planner made by Sovlio" width="1280" height="860"></div>
 </div></header>
 <main class="wrap">
+<section id="apps"><h2>Windows apps</h2><p class="lead">You can try each one for free before you buy.</p>
+<div class="grid three"><article class="card"><a class="shot" href="https://svl550.github.io/motamo/" tabindex="-1" aria-hidden="true"><img src="covers/motamo.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Motamo</h3><p>Turns audio and video into text on your own PC, without sending your files anywhere. In English and French.</p><div class="buy"><b>$19</b><a class="btn" href="https://svl550.github.io/motamo/">Try it<span class="sr"> Motamo</span></a></div></div></article>
+<article class="card"><a class="shot" href="https://svl550.github.io/mnemo-study/" tabindex="-1" aria-hidden="true"><img src="covers/mnemo-study.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Mnémo Study</h3><p>Turns your courses into flashcards, quizzes and a study plan. Works from PDFs, slides, Word files and photos.</p><div class="buy"><b>$29</b><a class="btn" href="https://svl550.github.io/mnemo-study/">Try it<span class="sr"> Mnémo Study</span></a></div></div></article>
+<article class="card" lang="fr"><a class="shot" href="https://svl550.github.io/mnemo/" tabindex="-1" aria-hidden="true"><img src="covers/mnemo-revisions.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Mnémo Révisions</h3><p>En français, pour les études de médecine et les EDN.</p><div class="buy"><b>€29</b><a class="btn" href="https://svl550.github.io/mnemo/">Essayer<span class="sr"> Mnémo Révisions</span></a></div></div></article></div>
+<p class="note">Free in your browser: <a href="https://svl550.github.io/mnemo-study/spaced-repetition-planner/">make a spaced repetition schedule</a> and export it to your calendar.</p></section>
 <section id="spreadsheets"><h2>Spreadsheets</h2><p class="lead">For Excel and Google Sheets. Each one comes blank, plus an example file with invented data so you can see how it works.</p>
 <div class="grid"><article class="card"><a class="shot" href="https://svl.gumroad.com/l/budget-2027" tabindex="-1" aria-hidden="true"><img src="covers/budget-planner-2027.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Budget Planner 2027</h3><p>Set a budget, log what you spend and see what is left each month.</p><div class="buy"><b>$7</b><a class="btn" href="https://svl.gumroad.com/l/budget-2027">View<span class="sr"> Budget Planner 2027</span></a></div></div></article>
 <article class="card"><a class="shot" href="https://svl.gumroad.com/l/freelance-tracker" tabindex="-1" aria-hidden="true"><img src="covers/freelance-tracker.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Freelance Business Tracker</h3><p>Invoices, late payments, expenses and the amount to set aside for tax.</p><div class="buy"><b>$9</b><a class="btn" href="https://svl.gumroad.com/l/freelance-tracker">View<span class="sr"> Freelance Business Tracker</span></a></div></div></article>
@@ -77,12 +83,10 @@ footer .wrap{display:flex;gap:8px 24px;flex-wrap:wrap}
 <article class="card"><a class="shot" href="https://svl.gumroad.com/l/study-planner" tabindex="-1" aria-hidden="true"><img src="covers/study-planner.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Study Planner</h3><p>Exam dates, grades and what to review today.</p><div class="buy"><b>$5</b><a class="btn" href="https://svl.gumroad.com/l/study-planner">View<span class="sr"> Study Planner</span></a></div></div></article>
 <article class="card"><a class="shot" href="https://svl.gumroad.com/l/job-search-tracker" tabindex="-1" aria-hidden="true"><img src="covers/job-search-tracker.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Job Search Tracker</h3><p>Every application in one place, and who to follow up with today.</p><div class="buy"><b>$5</b><a class="btn" href="https://svl.gumroad.com/l/job-search-tracker">View<span class="sr"> Job Search Tracker</span></a></div></div></article>
 <article class="card"><a class="shot" href="https://svl.gumroad.com/l/wedding-planner" tabindex="-1" aria-hidden="true"><img src="covers/wedding-planner.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Wedding Planner</h3><p>Budget, guests, tables and tasks in one file.</p><div class="buy"><b>$12</b><a class="btn" href="https://svl.gumroad.com/l/wedding-planner">View<span class="sr"> Wedding Planner</span></a></div></div></article>
-<article class="card"><a class="shot" href="https://payhip.com/b/UT4BC" tabindex="-1" aria-hidden="true"><img src="covers/content-calendar-2027.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Content Calendar 2027</h3><p>Plan your posts for the year and see which channels work.</p><div class="buy"><b>$7</b><a class="btn" href="https://payhip.com/b/UT4BC">View<span class="sr"> Content Calendar 2027</span></a></div></div></article></div>
+<article class="card"><a class="shot" href="https://payhip.com/b/UT4BC" tabindex="-1" aria-hidden="true"><img src="covers/content-calendar-2027.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Content Calendar 2027</h3><p>Plan your posts for the year and see which channels work.</p><div class="buy"><b>$7</b><a class="btn" href="https://payhip.com/b/UT4BC">View<span class="sr"> Content Calendar 2027</span></a></div></div></article>
+<article class="card" lang="fr"><a class="shot" href="https://svl.gumroad.com/l/suivi-achat-revente" tabindex="-1" aria-hidden="true"><img src="covers/suivi-achat-revente.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Suivi achat-revente</h3><p>En français. Vinted, Leboncoin, eBay : vois ce que tu gagnes vraiment.</p><div class="buy"><b>€9</b><a class="btn" href="https://svl.gumroad.com/l/suivi-achat-revente">Voir<span class="sr"> Suivi achat-revente</span></a></div></div></article>
+<article class="card" lang="fr"><a class="shot" href="https://svl.gumroad.com/l/suivi-micro-entreprise" tabindex="-1" aria-hidden="true"><img src="covers/suivi-micro-entreprise.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Suivi micro-entreprise 2027</h3><p>En français. Recettes, cotisations, plafonds et TVA dans un seul fichier.</p><div class="buy"><b>€12</b><a class="btn" href="https://svl.gumroad.com/l/suivi-micro-entreprise">Voir<span class="sr"> Suivi micro-entreprise 2027</span></a></div></div></article></div>
 <div class="pack"><div><h3>Budget, Freelance, Shop and Study for $19</h3><p>These four spreadsheets cost $30 bought one by one.</p></div><a class="btn" href="https://svl.gumroad.com/l/spreadsheet-bundle">View the bundle</a></div></section>
-<section id="study"><h2>Study app</h2><p class="lead">Mnémo is a Windows app that turns your own courses into flashcards, quizzes and a study plan. Try it free for 7 days.</p>
-<div class="grid"><article class="card"><a class="shot" href="https://svl550.github.io/mnemo-study/" tabindex="-1" aria-hidden="true"><img src="covers/mnemo-study.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Mnémo Study</h3><p>In English, for any subject. Works from PDFs, slides, Word files and photos.</p><div class="buy"><b>$29</b><a class="btn" href="https://svl550.github.io/mnemo-study/">Try it<span class="sr"> Mnémo Study</span></a></div></div></article>
-<article class="card" lang="fr"><a class="shot" href="https://svl550.github.io/mnemo/" tabindex="-1" aria-hidden="true"><img src="covers/mnemo-revisions.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Mnémo Révisions</h3><p>En français, pour les études de médecine et les EDN.</p><div class="buy"><b>€29</b><a class="btn" href="https://svl550.github.io/mnemo/">Essayer<span class="sr"> Mnémo Révisions</span></a></div></div></article></div>
-<p class="note">Free in your browser: <a href="https://svl550.github.io/mnemo-study/spaced-repetition-planner/">make a spaced repetition schedule</a> and export it to your calendar.</p></section>
 <section id="data"><h2>Company data</h2><p class="lead">Real companies in CSV, JSON and SQLite, each with a link to its source on Wikidata. No email addresses or personal contacts.</p>
 <div class="grid"><article class="card"><a class="shot" href="https://svl.gumroad.com/l/gnmoo" tabindex="-1" aria-hidden="true"><img src="covers/software-companies-2026.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>Software Companies Database 2026</h3><p>4,530 companies in 119 countries. The AI list is already included.</p><div class="buy"><b>$19+</b><a class="btn" href="https://svl.gumroad.com/l/gnmoo">View<span class="sr"> Software Companies Database 2026</span></a></div></div></article>
 <article class="card"><a class="shot" href="https://svl.gumroad.com/l/ai-companies-2026" tabindex="-1" aria-hidden="true"><img src="covers/ai-companies-2026.png" alt="" width="1280" height="720" loading="lazy"></a><div class="body"><h3>AI Companies 2026</h3><p>817 AI companies in 77 countries. A smaller file if AI is all you need.</p><div class="buy"><b>$9</b><a class="btn" href="https://svl.gumroad.com/l/ai-companies-2026">View<span class="sr"> AI Companies 2026</span></a></div></div></article></div>
@@ -106,6 +110,6 @@ footer .wrap{display:flex;gap:8px 24px;flex-wrap:wrap}
 <details><summary>How accurate is the company data?</summary><p>Facts come from Wikidata, which volunteers edit, so some can be wrong or out of date. Every website answered when checked in December 2026.</p></details>
 </section>
 </main>
-<footer><div class="wrap"><span>© 2026 Svl</span><a href="https://svl.gumroad.com">Gumroad</a><a href="https://ko-fi.com/svltools">Ko-fi</a><a href="https://payhip.com/u17980064162432118466936">Payhip</a><a href="https://github.com/Svl550">GitHub</a><a href="https://www.kaggle.com/hesfjsq">Kaggle</a></div></footer>
+<footer><div class="wrap"><span>© 2026 Sovlio</span><a href="https://svl.gumroad.com">Gumroad</a><a href="https://ko-fi.com/svltools">Ko-fi</a><a href="https://payhip.com/u17980064162432118466936">Payhip</a><a href="https://github.com/Svl550">GitHub</a><a href="https://www.kaggle.com/hesfjsq">Kaggle</a></div></footer>
 </body>
 </html>
