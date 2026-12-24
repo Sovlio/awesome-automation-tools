@@ -1,10 +1,10 @@
 # Sovlio
 
-[![Sovlio](covers/sovlio.png)](https://svl550.github.io/awesome-automation-tools/)
+[![Sovlio](covers/sovlio.png)](https://sovlio.github.io/awesome-automation-tools/)
 
 Apps and spreadsheets that do the boring part, plus company data and Python tools.
 
-**[Open the website](https://svl550.github.io/awesome-automation-tools/)** or go to the [Gumroad store](https://svl.gumroad.com).
+**[Open the website](https://sovlio.github.io/awesome-automation-tools/)** or go to the [Gumroad store](https://svl.gumroad.com).
 
 This repository holds the website. The products themselves are downloads on Gumroad. You can also buy them on [Ko-fi](https://ko-fi.com/svltools/shop) or [Payhip](https://payhip.com/u17980064162432118466936).
 
@@ -29,11 +29,11 @@ This repository holds the website. The products themselves are downloads on Gumr
 
 | Product | What it does | Price |
 |---|---|---:|
-| [Motamo](https://svl550.github.io/motamo/) | Turns audio and video into text on your own PC, offline. Free to try. | $19 |
-| [Mnémo Study](https://svl550.github.io/mnemo-study/) | Turns your courses into flashcards, quizzes and a study plan. In English, any subject. 7-day free trial. | $29 |
-| [Mnémo Révisions](https://svl550.github.io/mnemo/) | The French version, for medical studies and the EDN exam. 7-day free trial. | €29 |
+| [Motamo](https://sovlio.github.io/motamo/) | Turns audio and video into text on your own PC, offline. Free to try. | $19 |
+| [Mnémo Study](https://sovlio.github.io/mnemo-study/) | Turns your courses into flashcards, quizzes and a study plan. In English, any subject. 7-day free trial. | $29 |
+| [Mnémo Révisions](https://sovlio.github.io/mnemo/) | The French version, for medical studies and the EDN exam. 7-day free trial. | €29 |
 
-Free in your browser: [spaced repetition schedule maker](https://svl550.github.io/mnemo-study/spaced-repetition-planner/).
+Free in your browser: [spaced repetition schedule maker](https://sovlio.github.io/mnemo-study/spaced-repetition-planner/).
 
 ## Company data in CSV, JSON and SQLite
 
@@ -63,4 +63,4 @@ You need Python installed and basic command line knowledge.
 
 ## Free tools in your browser
 
-[DevToolkit Pro](https://svl550.github.io/dev-tools-hub/) needs no installation.
+[DevToolkit Pro](https://sovlio.github.io/dev-tools-hub/) needs no installation.
